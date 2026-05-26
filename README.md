@@ -81,7 +81,7 @@ PORT=3000
 npm run dev:stdio
 ```
 
-**Remote HTTP/SSE mode** (for Perplexity or any remote MCP client):
+**Remote Streamable HTTP mode** (for Perplexity or any remote MCP client):
 
 ```bash
 npm run dev:remote
@@ -98,16 +98,16 @@ npm run start:remote
 
 ## Connecting to Perplexity
 
-Deploy to a platform that provides HTTPS (Railway, Render, etc.) and use the `/sse` endpoint as your MCP Server URL.
+Deploy to a platform that provides HTTPS (Railway, Render, etc.) and use the `/mcp` endpoint as your MCP Server URL.
 
 In Perplexity → Account settings → Connectors → + Custom connector → Remote:
 
 | Field | Value |
 |-------|-------|
 | Name | `youtube-channel-mcp` |
-| MCP Server URL | `https://your-deployed-url.com/sse` |
+| MCP Server URL | `https://your-deployed-url.com/mcp` |
 | Authentication | None |
-| Transport | SSE |
+| Transport | Streamable HTTP |
 
 ***
 
@@ -151,7 +151,7 @@ Replace these with your own niche's terms and the rest of the tools work as-is.
 - [TypeScript](https://www.typescriptlang.org/)
 - [Model Context Protocol SDK](https://github.com/modelcontextprotocol/typescript-sdk) (`@modelcontextprotocol/sdk`)
 - [Zod](https://zod.dev/) for input validation
-- [Express](https://expressjs.com/) for remote HTTP/SSE transport
+- [Express](https://expressjs.com/) for remote Streamable HTTP transport
 - [YouTube Data API v3](https://developers.google.com/youtube/v3)
 
 ***
